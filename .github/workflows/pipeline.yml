@@ -1,0 +1,23 @@
+name: Pipeline Demo
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build-test-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Etapa de build
+        run: echo "Build executado com sucesso"
+
+      - name: Etapa de testes
+        run: echo "Testes executados com sucesso"
+
+      - name: Etapa de deploy
+        run: echo "Deploy executado com sucesso"
